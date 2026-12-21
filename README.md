@@ -842,4 +842,8 @@ This repository is updated regularly as I solve new problems and learn new techn
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/JaiAgrawal1110/DSA_Practise/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/JaiAgrawal1110/DSA_Practise/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
