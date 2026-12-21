@@ -846,4 +846,5 @@ This repository is updated regularly as I solve new problems and learn new techn
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/JaiAgrawal1110/DSA_Practise/tree/master/0584-find-customer-referee) |
+| [1757-recyclable-and-low-fat-products](https://github.com/JaiAgrawal1110/DSA_Practise/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
